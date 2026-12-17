@@ -238,7 +238,7 @@
                     <i class="ti ti-x text-xl"></i>
                 </button>
             </div>
-            <div class="p-4 overflow-y-auto flex-1 min-h-0">
+            <div class="p-4 flex flex-col min-h-0">
                 <p class="text-sm text-gray-600 dark:text-gray-400 mb-3">
                     以下の祝祭日が追加されます。確認の上、実行してください。
                     <br><span class="text-xs text-yellow-600 dark:text-yellow-400">※データは重複追加されます。必要に応じて削除を行ってください。</span>
@@ -246,7 +246,7 @@
                 <div id="template-loading" class="flex justify-center py-8" style="display:none;">
                     <i class="ti ti-loader-2 animate-spin text-2xl text-blue-600"></i>
                 </div>
-                <div class="rounded-sm border border-gray-200 dark:border-gray-700">
+                <div class="overflow-y-auto rounded-sm border border-gray-200 dark:border-gray-700">
                     <table class="w-full text-sm text-left text-gray-500 dark:text-gray-400">
                         <thead class="text-xs text-gray-700 uppercase bg-gray-50 dark:bg-gray-700 dark:text-gray-400 sticky top-0">
                             <tr>
